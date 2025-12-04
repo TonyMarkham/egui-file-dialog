@@ -13,7 +13,7 @@ exclude = ["media/", "!media/readme/", ".github/"]
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-egui = { version = "0.33.0", default-features = false }
+egui = { git = "https://github.com/TonyMarkham/egui.git", branch = "feature/left-right-modifiers", default-features = false }
 # fetch user folders
 directories = "6.0"
 # canonicalize paths
